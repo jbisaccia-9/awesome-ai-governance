@@ -70,6 +70,7 @@ under the same published contribution criteria.
 - [GOPAL](https://github.com/Principled-Evolution/gopal) - Apache-2.0 library of 85 Rego policies encoding AI-governance regulations (EU AI Act, NIST AI RMF, ICAO/FAA/EASA aviation, FERPA/COPPA, fair lending) as executable allow/deny checks for the OPA engine, versioned per framework with allow/deny tests in CI.
 - [Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa) - CNCF general-purpose policy engine. Decouples policy decisions from application logic using the Rego language. Widely deployed for Kubernetes and API authorization.
 - [SpiceDB](https://github.com/authzed/spicedb) - Google Zanzibar-inspired database for fine-grained, relationship-based authorization. Useful for cross-agent and multi-tenant permission modeling.
+- [trade-gate](https://github.com/jbisaccia-9/trade-gate) - Order-validation gates for an automated trading agent, enforced as policy before execution: exclusion lists, position and spend caps, and a book-reconciliation check that refuses every order when the local state diverges from the broker's.
 
 ## LLM Safety & Guardrails
 
